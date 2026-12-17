@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:12:01+00:00",
+  "generated_at": "2026-12-17T06:00:24+00:00",
   "brand": "TrueDealAtlas",
   "niche": "US consumer brand coupons and discounts",
   "locale": "en-US",
@@ -89,8 +89,8 @@
       "attempts": 1,
       "status": "ok",
       "result": "offers",
-      "offer_count": 8,
-      "fetched_offer_count": 8
+      "offer_count": 1,
+      "fetched_offer_count": 1
     },
     {
       "name": "Gap",
@@ -109,8 +109,8 @@
       "attempts": 1,
       "status": "ok",
       "result": "offers",
-      "offer_count": 1,
-      "fetched_offer_count": 1
+      "offer_count": 2,
+      "fetched_offer_count": 2
     },
     {
       "name": "H&M",
@@ -339,12 +339,10 @@
       "source_url": "https://www.dell.com/en-us/shop/dell-deals/ar/8240",
       "fetch_mode": "static",
       "attempts": 2,
-      "status": "error",
-      "result": "unavailable",
-      "error": "HTTP Error 403: Forbidden",
+      "status": "ok",
+      "result": "empty",
       "offer_count": 0,
-      "fetched_offer_count": 0,
-      "retained_offer_count": 0
+      "fetched_offer_count": 0
     },
     {
       "name": "HP",
@@ -760,90 +758,14 @@
   "offers": [
     {
       "provider": "Old Navy",
-      "title": "Old Navy: Free Shipping on orders $50+ for",
-      "offer_text": "Order today to get it by 12/24. Free shipping on orders $50+ for Encore Members",
-      "conditions": "On orders $50+ for Encore Members",
-      "offer_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
-      "active": true
-    },
-    {
-      "provider": "Old Navy",
       "title": "Old Navy: Up To 75% Off Last Minute Gifts",
       "offer_text": "Up to 75% Off Last Minute Gifts",
       "conditions": "Last Minute Gifts",
       "offer_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
       "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
+      "fetched_at": "2026-12-17T05:53:42+00:00",
       "active": true,
       "discount_percent": 75
-    },
-    {
-      "provider": "Old Navy",
-      "title": "Old Navy: 75% Off Hot Deal + Extra",
-      "offer_text": "Shrunken Wool-Blend Crew-Neck Sweater $10.00 $39.99 75% Off Hot Deal + Extra 20% Off $100+",
-      "conditions": "Hot Deal",
-      "offer_url": "https://oldnavy.gap.com/browse/product.do?pid=1182260032&vid=1&pcid=26190&cid=26190&nav=meganav%3AWomen%3ADeals%3ASale",
-      "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
-      "active": true,
-      "discount_percent": 75
-    },
-    {
-      "provider": "Old Navy",
-      "title": "Old Navy: 30% Off Hot Deal + Extra",
-      "offer_text": "High-Waisted Wow Wide-Leg Jeans $26.00 $36.99 30% Off Hot Deal + Extra 20% Off $100+",
-      "conditions": "Hot Deal",
-      "offer_url": "https://oldnavy.gap.com/browse/product.do?pid=732609002&vid=1&pcid=26190&cid=26190&nav=meganav%3AWomen%3ADeals%3ASale",
-      "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
-      "active": true,
-      "discount_percent": 30
-    },
-    {
-      "provider": "Old Navy",
-      "title": "Old Navy: 60% Off Hot Deal + Extra",
-      "offer_text": "SoSoft Lite Ribbed Mock-Neck Sweater $13.99 $34.99 60% Off Hot Deal + Extra 20% Off $100+",
-      "conditions": "Hot Deal",
-      "offer_url": "https://oldnavy.gap.com/browse/product.do?pid=903420012&vid=1&pcid=26190&cid=26190&nav=meganav%3AWomen%3ADeals%3ASale",
-      "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
-      "active": true,
-      "discount_percent": 60
-    },
-    {
-      "provider": "Old Navy",
-      "title": "Old Navy: 41% Off Hot Deal + Extra",
-      "offer_text": "EveryWear Long-Sleeve T-Shirt $10.00 $16.99 41% Off Hot Deal + Extra 20% Off $100+",
-      "conditions": "Hot Deal",
-      "offer_url": "https://oldnavy.gap.com/browse/product.do?pid=896721072&vid=1&pcid=26190&cid=26190&nav=meganav%3AWomen%3ADeals%3ASale",
-      "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
-      "active": true,
-      "discount_percent": 41
-    },
-    {
-      "provider": "Old Navy",
-      "title": "Old Navy: 73% Off Hot Deal + Extra",
-      "offer_text": "High-Waisted SoComfy Jogger Sweatpants $10.00 $36.99 73% Off Hot Deal + Extra 20% Off $100+",
-      "conditions": "Hot Deal",
-      "offer_url": "https://oldnavy.gap.com/browse/product.do?pid=777362002&vid=1&pcid=26190&cid=26190&nav=meganav%3AWomen%3ADeals%3ASale",
-      "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
-      "active": true,
-      "discount_percent": 73
-    },
-    {
-      "provider": "Old Navy",
-      "title": "Old Navy: 50% Off Hot Deal + Extra",
-      "offer_text": "Snug Long-Sleeve Boatneck T-Shirt $10.00 $19.99 50% Off Hot Deal + Extra 20% Off $100+",
-      "conditions": "Hot Deal",
-      "offer_url": "https://oldnavy.gap.com/browse/product.do?pid=909484002&vid=1&pcid=26190&cid=26190&nav=meganav%3AWomen%3ADeals%3ASale",
-      "source_url": "https://oldnavy.gap.com/browse/category.do?cid=26190",
-      "fetched_at": "2026-12-16T21:05:22+00:00",
-      "active": true,
-      "discount_percent": 50
     },
     {
       "provider": "Gap",
@@ -852,7 +774,7 @@
       "conditions": "The Big Gift Event; your purchase — includes sale",
       "offer_url": "https://www.gap.com/browse/category.do?cid=6998",
       "source_url": "https://www.gap.com/browse/category.do?cid=6998",
-      "fetched_at": "2026-12-16T21:05:25+00:00",
+      "fetched_at": "2026-12-17T05:53:43+00:00",
       "active": true,
       "discount_percent": 50
     },
@@ -863,7 +785,7 @@
       "conditions": "Holiday deals",
       "offer_url": "https://www.gap.com/browse/category.do?cid=6998",
       "source_url": "https://www.gap.com/browse/category.do?cid=6998",
-      "fetched_at": "2026-12-16T21:05:25+00:00",
+      "fetched_at": "2026-12-17T05:53:43+00:00",
       "active": true,
       "discount_percent": 60
     },
@@ -874,7 +796,17 @@
       "conditions": "Encore Members; on $50+ and delivery by 12/24",
       "offer_url": "https://www.gap.com/browse/category.do?cid=6998",
       "source_url": "https://www.gap.com/browse/category.do?cid=6998",
-      "fetched_at": "2026-12-16T21:05:25+00:00",
+      "fetched_at": "2026-12-17T05:53:43+00:00",
+      "active": true
+    },
+    {
+      "provider": "Banana Republic",
+      "title": "Banana Republic: Free Shipping on purchases of $50+",
+      "offer_text": "Encore Members get free shipping on purchases of $50+.",
+      "conditions": "On purchases of $50+",
+      "offer_url": "https://bananarepublic.gap.com/browse/category.do?cid=69883",
+      "source_url": "https://bananarepublic.gap.com/browse/category.do?cid=69883",
+      "fetched_at": "2026-12-17T05:53:45+00:00",
       "active": true
     },
     {
@@ -884,7 +816,7 @@
       "conditions": "Sale styles",
       "offer_url": "https://bananarepublic.gap.com/browse/category.do?cid=69883",
       "source_url": "https://bananarepublic.gap.com/browse/category.do?cid=69883",
-      "fetched_at": "2026-12-16T21:05:27+00:00",
+      "fetched_at": "2026-12-17T05:53:45+00:00",
       "active": true,
       "discount_percent": 50
     },
@@ -895,7 +827,7 @@
       "conditions": "Select Styles",
       "offer_url": "https://www.nike.com/promo-code",
       "source_url": "https://www.nike.com/promo-code",
-      "fetched_at": "2026-12-16T21:06:01+00:00",
+      "fetched_at": "2026-12-17T05:54:19+00:00",
       "active": true,
       "discount_percent": 25
     },
@@ -906,7 +838,7 @@
       "conditions": "Jordan Styles",
       "offer_url": "https://www.nike.com/promo-code",
       "source_url": "https://www.nike.com/promo-code",
-      "fetched_at": "2026-12-16T21:06:01+00:00",
+      "fetched_at": "2026-12-17T05:54:19+00:00",
       "active": true,
       "discount_percent": 40
     },
@@ -917,7 +849,7 @@
       "conditions": "On Nike",
       "offer_url": "https://www.nike.com/promo-code",
       "source_url": "https://www.nike.com/promo-code",
-      "fetched_at": "2026-12-16T21:06:01+00:00",
+      "fetched_at": "2026-12-17T05:54:19+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -928,7 +860,7 @@
       "conditions": "Select Nike merchandise",
       "offer_url": "https://www.nike.com/promo-code",
       "source_url": "https://www.nike.com/promo-code",
-      "fetched_at": "2026-12-16T21:06:01+00:00",
+      "fetched_at": "2026-12-17T05:54:19+00:00",
       "active": true,
       "discount_percent": 25
     },
@@ -939,7 +871,7 @@
       "conditions": "Gift with Purchase",
       "offer_url": "https://www.ulta.com/promotion/21-days-of-beauty",
       "source_url": "https://www.ulta.com/promotion/21-days-of-beauty",
-      "fetched_at": "2026-12-16T21:06:07+00:00",
+      "fetched_at": "2026-12-17T05:54:26+00:00",
       "active": true
     },
     {
@@ -949,7 +881,7 @@
       "conditions": "Select JoyBright by Ulta Beauty",
       "offer_url": "https://www.ulta.com/promotion/21-days-of-beauty",
       "source_url": "https://www.ulta.com/promotion/21-days-of-beauty",
-      "fetched_at": "2026-12-16T21:06:07+00:00",
+      "fetched_at": "2026-12-17T05:54:26+00:00",
       "active": true,
       "discount_percent": 40
     },
@@ -960,7 +892,7 @@
       "conditions": "The first purchase¹ on your new card at Ulta Beauty",
       "offer_url": "https://www.ulta.com/promotion/21-days-of-beauty",
       "source_url": "https://www.ulta.com/promotion/21-days-of-beauty",
-      "fetched_at": "2026-12-16T21:06:07+00:00",
+      "fetched_at": "2026-12-17T05:54:26+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -971,18 +903,30 @@
       "conditions": "On $50 orders",
       "offer_url": "https://www.bathandbodyworks.com/c/sale",
       "source_url": "https://www.bathandbodyworks.com/c/sale",
-      "fetched_at": "2026-12-16T21:06:09+00:00",
+      "fetched_at": "2026-12-17T05:54:27+00:00",
       "active": true
     },
     {
       "provider": "Nordstrom Rack",
-      "title": "Nordstrom Rack: FAST & FREE gift pickup at your favorite Rack",
-      "offer_text": "FAST & FREE gift pickup at your favorite Rack.",
-      "conditions": "Pickup at your favorite Rack",
+      "title": "Nordstrom Rack: Extra 20% Off Select Cold-Weather Accessories",
+      "offer_text": "ON NOW: Extra 20% Off Select Cold-Weather Accessories",
+      "conditions": "Select Cold-Weather Accessories",
       "offer_url": "https://www.nordstromrack.com/clearance",
       "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
-      "active": true
+      "fetched_at": "2026-12-17T05:54:30+00:00",
+      "active": true,
+      "discount_percent": 20
+    },
+    {
+      "provider": "Nordstrom Rack",
+      "title": "Nordstrom Rack: Save on select full-price styles only, through December 21",
+      "offer_text": "Save on select full-price styles only, through December 21.",
+      "conditions": "Save on select full-price styles only, through December 21.",
+      "offer_url": "https://www.nordstromrack.com/clearance",
+      "source_url": "https://www.nordstromrack.com/clearance",
+      "fetched_at": "2026-12-17T05:54:30+00:00",
+      "active": true,
+      "valid_until_text": "December 21"
     },
     {
       "provider": "Nordstrom Rack",
@@ -991,7 +935,7 @@
       "conditions": "Clearance items only",
       "offer_url": "https://www.nordstromrack.com/clearance",
       "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
+      "fetched_at": "2026-12-17T05:54:30+00:00",
       "active": true
     },
     {
@@ -1001,7 +945,7 @@
       "conditions": "Clearance items only",
       "offer_url": "https://www.nordstromrack.com/clearance",
       "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
+      "fetched_at": "2026-12-17T05:54:30+00:00",
       "active": true
     },
     {
@@ -1011,7 +955,7 @@
       "conditions": "Select Jewelry & Watches",
       "offer_url": "https://www.nordstromrack.com/clearance",
       "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
+      "fetched_at": "2026-12-17T05:54:30+00:00",
       "active": true,
       "discount_percent": 25
     },
@@ -1022,7 +966,7 @@
       "conditions": "Select items",
       "offer_url": "https://www.nordstromrack.com/clearance",
       "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
+      "fetched_at": "2026-12-17T05:54:30+00:00",
       "active": true,
       "discount_percent": 72
     },
@@ -1033,20 +977,9 @@
       "conditions": "Select items",
       "offer_url": "https://www.nordstromrack.com/clearance",
       "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
+      "fetched_at": "2026-12-17T05:54:30+00:00",
       "active": true,
       "discount_percent": 71
-    },
-    {
-      "provider": "Nordstrom Rack",
-      "title": "Nordstrom Rack: Up To 68% Off select items",
-      "offer_text": "Up to 68% off select items",
-      "conditions": "Select items",
-      "offer_url": "https://www.nordstromrack.com/clearance",
-      "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
-      "active": true,
-      "discount_percent": 68
     },
     {
       "provider": "Nordstrom Rack",
@@ -1055,7 +988,7 @@
       "conditions": "Select items",
       "offer_url": "https://www.nordstromrack.com/clearance",
       "source_url": "https://www.nordstromrack.com/clearance",
-      "fetched_at": "2026-12-16T21:06:11+00:00",
+      "fetched_at": "2026-12-17T05:54:30+00:00",
       "active": true,
       "discount_percent": 37
     },
@@ -1066,7 +999,7 @@
       "conditions": "Every Day",
       "offer_url": "https://www.wayfair.com/coupon-codes-policy",
       "source_url": "https://www.wayfair.com/coupon-codes-policy",
-      "fetched_at": "2026-12-16T21:06:16+00:00",
+      "fetched_at": "2026-12-17T05:54:35+00:00",
       "active": true,
       "discount_percent": 70
     },
@@ -1077,7 +1010,7 @@
       "conditions": "Over $35",
       "offer_url": "https://www.wayfair.com/coupon-codes-policy",
       "source_url": "https://www.wayfair.com/coupon-codes-policy",
-      "fetched_at": "2026-12-16T21:06:16+00:00",
+      "fetched_at": "2026-12-17T05:54:35+00:00",
       "active": true
     },
     {
@@ -1087,7 +1020,7 @@
       "conditions": "Your first qualifying order of $250+",
       "offer_url": "https://www.wayfair.com/coupon-codes-policy",
       "source_url": "https://www.wayfair.com/coupon-codes-policy",
-      "fetched_at": "2026-12-16T21:06:16+00:00",
+      "fetched_at": "2026-12-17T05:54:35+00:00",
       "active": true
     },
     {
@@ -1119,7 +1052,7 @@
       "conditions": "Select fashion, tech, and more; Code SHOPGIFTS20",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1130,7 +1063,7 @@
       "conditions": "From adidas; Code DECEMBER20",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1141,7 +1074,7 @@
       "conditions": "EBay Refurbished cell phones and accessories",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 60
     },
@@ -1152,7 +1085,7 @@
       "conditions": "With warranty",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 60
     },
@@ -1163,7 +1096,7 @@
       "conditions": "Refurbished home and tools with warranty",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 50
     },
@@ -1174,7 +1107,7 @@
       "conditions": "Renewable energy",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1185,7 +1118,7 @@
       "conditions": "Toys and lifestyle",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1196,7 +1129,7 @@
       "conditions": "Home and garden",
       "offer_url": "https://www.ebay.com/deals",
       "source_url": "https://www.ebay.com/deals",
-      "fetched_at": "2026-12-16T21:06:21+00:00",
+      "fetched_at": "2026-12-17T05:54:40+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1207,7 +1140,7 @@
       "conditions": "With exclusive offers for students, teachers, government, military and corporate employees",
       "offer_url": "https://www.samsung.com/us/offers/",
       "source_url": "https://www.samsung.com/us/offers/",
-      "fetched_at": "2026-12-16T21:06:26+00:00",
+      "fetched_at": "2026-12-17T05:54:44+00:00",
       "active": true,
       "discount_percent": 30
     },
@@ -1218,7 +1151,7 @@
       "conditions": "First order of $1,000+, exclusive savings & 1:1 tech support",
       "offer_url": "https://www.lenovo.com/us/en/d/deals/",
       "source_url": "https://www.lenovo.com/us/en/d/deals/",
-      "fetched_at": "2026-12-16T21:07:25+00:00",
+      "fetched_at": "2026-12-17T05:55:42+00:00",
       "active": true
     },
     {
@@ -1228,7 +1161,7 @@
       "conditions": "Eligible purchases when you verify with ID",
       "offer_url": "https://store.google.com/us/collection/offers?hl=en-US",
       "source_url": "https://store.google.com/us/collection/offers?hl=en-US",
-      "fetched_at": "2026-12-16T21:07:27+00:00",
+      "fetched_at": "2026-12-17T05:55:44+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -1239,7 +1172,7 @@
       "conditions": "Any unlimited plan for 12 months when you join Google Fi Wireless",
       "offer_url": "https://store.google.com/us/collection/offers?hl=en-US",
       "source_url": "https://store.google.com/us/collection/offers?hl=en-US",
-      "fetched_at": "2026-12-16T21:07:27+00:00",
+      "fetched_at": "2026-12-17T05:55:44+00:00",
       "active": true,
       "discount_percent": 50
     },
@@ -1250,7 +1183,7 @@
       "conditions": "Instantly and $799 back over 24 monthly credits",
       "offer_url": "https://store.google.com/us/collection/offers?hl=en-US",
       "source_url": "https://store.google.com/us/collection/offers?hl=en-US",
-      "fetched_at": "2026-12-16T21:07:27+00:00",
+      "fetched_at": "2026-12-17T05:55:44+00:00",
       "active": true
     },
     {
@@ -1260,7 +1193,7 @@
       "conditions": "Pixel 11 Pro XL, plus $10/mo off your phone plan when you join Google Fi Wireless",
       "offer_url": "https://store.google.com/us/collection/offers?hl=en-US",
       "source_url": "https://store.google.com/us/collection/offers?hl=en-US",
-      "fetched_at": "2026-12-16T21:07:27+00:00",
+      "fetched_at": "2026-12-17T05:55:44+00:00",
       "active": true
     },
     {
@@ -1270,7 +1203,7 @@
       "conditions": "When you buy a Spigen Vault Keychain for Google Tag with a Google Pixel Tag",
       "offer_url": "https://store.google.com/us/collection/offers?hl=en-US",
       "source_url": "https://store.google.com/us/collection/offers?hl=en-US",
-      "fetched_at": "2026-12-16T21:07:27+00:00",
+      "fetched_at": "2026-12-17T05:55:44+00:00",
       "active": true
     },
     {
@@ -1280,7 +1213,7 @@
       "conditions": "HOLIDAY GIFT WITH PURCHASE",
       "offer_url": "https://www.cotopaxi.com/collections/sale",
       "source_url": "https://www.cotopaxi.com/collections/sale",
-      "fetched_at": "2026-12-16T21:07:29+00:00",
+      "fetched_at": "2026-12-17T05:55:46+00:00",
       "active": true
     },
     {
@@ -1290,7 +1223,7 @@
       "conditions": "On orders over $100",
       "offer_url": "https://topodesigns.com/collections/sale-collection",
       "source_url": "https://topodesigns.com/collections/sale-collection",
-      "fetched_at": "2026-12-16T21:07:31+00:00",
+      "fetched_at": "2026-12-17T05:55:49+00:00",
       "active": true
     },
     {
@@ -1300,7 +1233,7 @@
       "conditions": "Your first order",
       "offer_url": "https://topodesigns.com/collections/sale-collection",
       "source_url": "https://topodesigns.com/collections/sale-collection",
-      "fetched_at": "2026-12-16T21:07:31+00:00",
+      "fetched_at": "2026-12-17T05:55:49+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -1311,7 +1244,7 @@
       "conditions": "Past Season Styles",
       "offer_url": "https://www.outdoorresearch.com/collections/sale",
       "source_url": "https://www.outdoorresearch.com/collections/sale",
-      "fetched_at": "2026-12-16T21:07:33+00:00",
+      "fetched_at": "2026-12-17T05:55:51+00:00",
       "active": true,
       "discount_percent": 50
     },
@@ -1322,7 +1255,7 @@
       "conditions": "On US orders $125+",
       "offer_url": "https://www.outdoorresearch.com/collections/sale",
       "source_url": "https://www.outdoorresearch.com/collections/sale",
-      "fetched_at": "2026-12-16T21:07:33+00:00",
+      "fetched_at": "2026-12-17T05:55:51+00:00",
       "active": true
     },
     {
@@ -1332,7 +1265,7 @@
       "conditions": "While supplies last",
       "offer_url": "https://www.mountainhardwear.com/outdoor-clothing-outlet/",
       "source_url": "https://www.mountainhardwear.com/outdoor-clothing-outlet/",
-      "fetched_at": "2026-12-16T21:07:34+00:00",
+      "fetched_at": "2026-12-17T05:55:52+00:00",
       "active": true,
       "discount_percent": 40
     },
@@ -1343,7 +1276,7 @@
       "conditions": "Original pricing",
       "offer_url": "https://www.mountainhardwear.com/outdoor-clothing-outlet/",
       "source_url": "https://www.mountainhardwear.com/outdoor-clothing-outlet/",
-      "fetched_at": "2026-12-16T21:07:34+00:00",
+      "fetched_at": "2026-12-17T05:55:52+00:00",
       "active": true,
       "discount_percent": 70
     },
@@ -1354,7 +1287,7 @@
       "conditions": "When you sign up for texts",
       "offer_url": "javascript:void(0)",
       "source_url": "https://www.mountainhardwear.com/outdoor-clothing-outlet/",
-      "fetched_at": "2026-12-16T21:07:34+00:00",
+      "fetched_at": "2026-12-17T05:55:52+00:00",
       "active": true,
       "discount_percent": 15
     },
@@ -1365,7 +1298,7 @@
       "conditions": "Best Selling Cookware, Knives, Bakeware and more",
       "offer_url": "https://madeincookware.com/collections/new-customer-welcome-offer",
       "source_url": "https://madeincookware.com/collections/new-customer-welcome-offer",
-      "fetched_at": "2026-12-16T21:07:36+00:00",
+      "fetched_at": "2026-12-17T05:55:54+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1376,7 +1309,7 @@
       "conditions": "Free gift",
       "offer_url": "https://madeincookware.com/collections/new-customer-welcome-offer",
       "source_url": "https://madeincookware.com/collections/new-customer-welcome-offer",
-      "fetched_at": "2026-12-16T21:07:36+00:00",
+      "fetched_at": "2026-12-17T05:55:54+00:00",
       "active": true
     },
     {
@@ -1386,7 +1319,7 @@
       "conditions": "$100+, 30-day trial, free returns",
       "offer_url": "https://greatjonesgoods.com/collections/warehouse-sale",
       "source_url": "https://greatjonesgoods.com/collections/warehouse-sale",
-      "fetched_at": "2026-12-16T21:07:37+00:00",
+      "fetched_at": "2026-12-17T05:55:55+00:00",
       "active": true
     },
     {
@@ -1396,7 +1329,7 @@
       "conditions": "Your first purchase",
       "offer_url": "https://www.bollandbranch.com/collections/sale/",
       "source_url": "https://www.bollandbranch.com/collections/sale/",
-      "fetched_at": "2026-12-16T21:07:40+00:00",
+      "fetched_at": "2026-12-17T05:55:57+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1407,7 +1340,7 @@
       "conditions": "Get It By 12/25; On $75+",
       "offer_url": "https://www.everlane.com/collections/womens-sale",
       "source_url": "https://www.everlane.com/collections/womens-sale",
-      "fetched_at": "2026-12-16T21:08:13+00:00",
+      "fetched_at": "2026-12-17T05:56:30+00:00",
       "active": true
     },
     {
@@ -1417,7 +1350,7 @@
       "conditions": "Ends Tonight; Select Styles",
       "offer_url": "https://www.everlane.com/collections/womens-sale",
       "source_url": "https://www.everlane.com/collections/womens-sale",
-      "fetched_at": "2026-12-16T21:08:13+00:00",
+      "fetched_at": "2026-12-17T05:56:30+00:00",
       "active": true,
       "discount_percent": 40
     },
@@ -1428,7 +1361,7 @@
       "conditions": "On orders $75+",
       "offer_url": "https://www.everlane.com/collections/womens-sale",
       "source_url": "https://www.everlane.com/collections/womens-sale",
-      "fetched_at": "2026-12-16T21:08:13+00:00",
+      "fetched_at": "2026-12-17T05:56:30+00:00",
       "active": true
     },
     {
@@ -1438,7 +1371,7 @@
       "conditions": "Your first order",
       "offer_url": "https://www.everlane.com/collections/womens-sale",
       "source_url": "https://www.everlane.com/collections/womens-sale",
-      "fetched_at": "2026-12-16T21:08:13+00:00",
+      "fetched_at": "2026-12-17T05:56:30+00:00",
       "active": true,
       "discount_percent": 15
     },
@@ -1449,7 +1382,7 @@
       "conditions": "Your first order",
       "offer_url": "https://www.everlane.com/collections/womens-sale",
       "source_url": "https://www.everlane.com/collections/womens-sale",
-      "fetched_at": "2026-12-16T21:08:13+00:00",
+      "fetched_at": "2026-12-17T05:56:30+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1460,7 +1393,7 @@
       "conditions": "OVER $150 & 60 DAY RETURNS",
       "offer_url": "https://fahertybrand.com/collections/sale",
       "source_url": "https://fahertybrand.com/collections/sale",
-      "fetched_at": "2026-12-16T21:08:15+00:00",
+      "fetched_at": "2026-12-17T05:56:32+00:00",
       "active": true
     },
     {
@@ -1470,7 +1403,7 @@
       "conditions": "Over $150",
       "offer_url": "https://fahertybrand.com/collections/sale",
       "source_url": "https://fahertybrand.com/collections/sale",
-      "fetched_at": "2026-12-16T21:08:15+00:00",
+      "fetched_at": "2026-12-17T05:56:32+00:00",
       "active": true
     },
     {
@@ -1480,7 +1413,7 @@
       "conditions": "Your first online purchase when you sign up",
       "offer_url": "https://fahertybrand.com/collections/sale",
       "source_url": "https://fahertybrand.com/collections/sale",
-      "fetched_at": "2026-12-16T21:08:15+00:00",
+      "fetched_at": "2026-12-17T05:56:32+00:00",
       "active": true,
       "discount_percent": 15
     },
@@ -1491,7 +1424,7 @@
       "conditions": "On orders over $75",
       "offer_url": "https://www.marinelayer.com/collections/last-call",
       "source_url": "https://www.marinelayer.com/collections/last-call",
-      "fetched_at": "2026-12-16T21:08:17+00:00",
+      "fetched_at": "2026-12-17T05:56:34+00:00",
       "active": true
     },
     {
@@ -1501,7 +1434,7 @@
       "conditions": "Any 3 Tees",
       "offer_url": "https://www.marinelayer.com/collections/last-call",
       "source_url": "https://www.marinelayer.com/collections/last-call",
-      "fetched_at": "2026-12-16T21:08:17+00:00",
+      "fetched_at": "2026-12-17T05:56:34+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1533,7 +1466,7 @@
       "conditions": "Your 1st Purchase",
       "offer_url": "https://www.taylorstitch.com/collections/mens-last-call",
       "source_url": "https://www.taylorstitch.com/collections/mens-last-call",
-      "fetched_at": "2026-12-16T21:08:20+00:00",
+      "fetched_at": "2026-12-17T05:56:37+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1544,7 +1477,7 @@
       "conditions": "Your First Order —",
       "offer_url": "https://www.taylorstitch.com/collections/mens-last-call",
       "source_url": "https://www.taylorstitch.com/collections/mens-last-call",
-      "fetched_at": "2026-12-16T21:08:20+00:00",
+      "fetched_at": "2026-12-17T05:56:37+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1555,7 +1488,7 @@
       "conditions": "Your first purchase",
       "offer_url": "https://www.taylorstitch.com/collections/mens-last-call",
       "source_url": "https://www.taylorstitch.com/collections/mens-last-call",
-      "fetched_at": "2026-12-16T21:08:20+00:00",
+      "fetched_at": "2026-12-17T05:56:37+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1566,7 +1499,7 @@
       "conditions": "Your first purchase",
       "offer_url": "https://www.alexmill.com/collections/womens-sale",
       "source_url": "https://www.alexmill.com/collections/womens-sale",
-      "fetched_at": "2026-12-16T21:08:21+00:00",
+      "fetched_at": "2026-12-17T05:56:38+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -1587,7 +1520,7 @@
       "conditions": "On orders $100+",
       "offer_url": "https://www.outdoorvoices.com/collections/ov-extra",
       "source_url": "https://www.outdoorvoices.com/collections/ov-extra",
-      "fetched_at": "2026-12-16T21:08:34+00:00",
+      "fetched_at": "2026-12-17T05:56:52+00:00",
       "active": true
     },
     {
@@ -1597,7 +1530,7 @@
       "conditions": "On orders over $100 in the U",
       "offer_url": "https://www.outdoorvoices.com/collections/ov-extra",
       "source_url": "https://www.outdoorvoices.com/collections/ov-extra",
-      "fetched_at": "2026-12-16T21:08:34+00:00",
+      "fetched_at": "2026-12-17T05:56:52+00:00",
       "active": true
     },
     {
@@ -1607,7 +1540,7 @@
       "conditions": "+ EXTRA 10% OFF EVERYTHING",
       "offer_url": "https://www.universalstandard.com/pages/sale",
       "source_url": "https://www.universalstandard.com/pages/sale",
-      "fetched_at": "2026-12-16T21:08:35+00:00",
+      "fetched_at": "2026-12-17T05:56:53+00:00",
       "active": true,
       "discount_percent": 40
     },
@@ -1618,7 +1551,7 @@
       "conditions": "Flash Sale - $35 Denim",
       "offer_url": "https://www.universalstandard.com/pages/sale",
       "source_url": "https://www.universalstandard.com/pages/sale",
-      "fetched_at": "2026-12-16T21:08:35+00:00",
+      "fetched_at": "2026-12-17T05:56:53+00:00",
       "active": true
     },
     {
@@ -1628,7 +1561,7 @@
       "conditions": "& Fast Returns",
       "offer_url": "https://www.universalstandard.com/pages/sale",
       "source_url": "https://www.universalstandard.com/pages/sale",
-      "fetched_at": "2026-12-16T21:08:35+00:00",
+      "fetched_at": "2026-12-17T05:56:53+00:00",
       "active": true
     },
     {
@@ -1638,7 +1571,7 @@
       "conditions": "IN APP",
       "offer_url": "https://www.biossance.com/c/offers/",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true
     },
     {
@@ -1648,7 +1581,7 @@
       "conditions": "$100+ 🔥 FREE 2-DAY SHIPPING ON $75+",
       "offer_url": "https://www.biossance.com/c/offers/",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true,
       "discount_percent": 25
     },
@@ -1659,7 +1592,7 @@
       "conditions": "FOR STUDENTS",
       "offer_url": "https://www.biossance.com/c/offers/",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1670,7 +1603,7 @@
       "conditions": "FOR TEACHERS",
       "offer_url": "https://www.biossance.com/c/offers/",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1681,7 +1614,7 @@
       "conditions": "FOR HEALTHCARE HEROES",
       "offer_url": "https://www.biossance.com/c/offers/",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1692,7 +1625,7 @@
       "conditions": "YOUR FIRST ORDER",
       "offer_url": "https://www.biossance.com/c/offers/",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true
     },
     {
@@ -1702,7 +1635,7 @@
       "conditions": "FOR STUDENTS Verify your student status to unlock your exclusive 20% discount",
       "offer_url": "https://secure.gocertify.me/at/biossance/student",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1713,7 +1646,7 @@
       "conditions": "FOR TEACHERS A little thank you for everything you do",
       "offer_url": "https://secure.gocertify.me/at/biossance/teacher",
       "source_url": "https://www.biossance.com/c/offers/",
-      "fetched_at": "2026-12-16T21:08:39+00:00",
+      "fetched_at": "2026-12-17T05:56:57+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1724,7 +1657,7 @@
       "conditions": "On orders $50+",
       "offer_url": "https://www.cocokind.com/collections/sale",
       "source_url": "https://www.cocokind.com/collections/sale",
-      "fetched_at": "2026-12-16T21:08:44+00:00",
+      "fetched_at": "2026-12-17T05:57:02+00:00",
       "active": true
     },
     {
@@ -1734,7 +1667,7 @@
       "conditions": "Plus early access to launches, skincare tips and more",
       "offer_url": "https://www.cocokind.com/collections/sale",
       "source_url": "https://www.cocokind.com/collections/sale",
-      "fetched_at": "2026-12-16T21:08:44+00:00",
+      "fetched_at": "2026-12-17T05:57:02+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -1745,7 +1678,7 @@
       "conditions": "Customizable Bundles",
       "offer_url": "https://iliabeauty.com/collections/ilia-sale",
       "source_url": "https://iliabeauty.com/collections/ilia-sale",
-      "fetched_at": "2026-12-16T21:08:50+00:00",
+      "fetched_at": "2026-12-17T05:57:09+00:00",
       "active": true,
       "discount_percent": 25
     },
@@ -1756,7 +1689,7 @@
       "conditions": "Your first order",
       "offer_url": "https://iliabeauty.com/collections/ilia-sale",
       "source_url": "https://iliabeauty.com/collections/ilia-sale",
-      "fetched_at": "2026-12-16T21:08:50+00:00",
+      "fetched_at": "2026-12-17T05:57:09+00:00",
       "active": true,
       "discount_percent": 15
     },
@@ -1767,7 +1700,7 @@
       "conditions": "Customizable Bundles Shop all Bundles",
       "offer_url": "https://iliabeauty.com/collections/gifts-sets-bundles",
       "source_url": "https://iliabeauty.com/collections/ilia-sale",
-      "fetched_at": "2026-12-16T21:08:50+00:00",
+      "fetched_at": "2026-12-17T05:57:09+00:00",
       "active": true,
       "discount_percent": 25
     },
@@ -1778,7 +1711,7 @@
       "conditions": "On orders $50+",
       "offer_url": "https://lovekinship.com/collections/sale",
       "source_url": "https://lovekinship.com/collections/sale",
-      "fetched_at": "2026-12-16T21:08:54+00:00",
+      "fetched_at": "2026-12-17T05:57:13+00:00",
       "active": true
     },
     {
@@ -1788,7 +1721,7 @@
       "conditions": "On US Orders $50+ & Free Returns",
       "offer_url": "https://kosas.com/pages/offers",
       "source_url": "https://kosas.com/pages/offers",
-      "fetched_at": "2026-12-16T21:08:58+00:00",
+      "fetched_at": "2026-12-17T05:57:18+00:00",
       "active": true
     },
     {
@@ -1798,7 +1731,7 @@
       "conditions": "Your First Order",
       "offer_url": "https://kosas.com/pages/offers",
       "source_url": "https://kosas.com/pages/offers",
-      "fetched_at": "2026-12-16T21:08:58+00:00",
+      "fetched_at": "2026-12-17T05:57:18+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -1809,7 +1742,7 @@
       "conditions": "Your",
       "offer_url": "https://kosas.com/pages/offers",
       "source_url": "https://kosas.com/pages/offers",
-      "fetched_at": "2026-12-16T21:08:58+00:00",
+      "fetched_at": "2026-12-17T05:57:18+00:00",
       "active": true
     },
     {
@@ -1819,7 +1752,7 @@
       "conditions": "Your Next Purchase Of $50+",
       "offer_url": "https://necessaire.com/pages/referrals",
       "source_url": "https://necessaire.com/pages/referrals",
-      "fetched_at": "2026-12-16T21:09:03+00:00",
+      "fetched_at": "2026-12-17T05:57:24+00:00",
       "active": true
     },
     {
@@ -1829,7 +1762,7 @@
       "conditions": "& A Free Hand Cream",
       "offer_url": "https://necessaire.com/pages/referrals",
       "source_url": "https://necessaire.com/pages/referrals",
-      "fetched_at": "2026-12-16T21:09:03+00:00",
+      "fetched_at": "2026-12-17T05:57:24+00:00",
       "active": true
     },
     {
@@ -1839,7 +1772,7 @@
       "conditions": "Your First Order",
       "offer_url": "https://www.tower28beauty.com/collections/eligible-for-promo",
       "source_url": "https://www.tower28beauty.com/collections/eligible-for-promo",
-      "fetched_at": "2026-12-16T21:09:14+00:00",
+      "fetched_at": "2026-12-17T05:57:36+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -1850,7 +1783,7 @@
       "conditions": "WITH PURCHASE",
       "offer_url": "https://www.tower28beauty.com/collections/eligible-for-promo",
       "source_url": "https://www.tower28beauty.com/collections/eligible-for-promo",
-      "fetched_at": "2026-12-16T21:09:14+00:00",
+      "fetched_at": "2026-12-17T05:57:36+00:00",
       "active": true
     },
     {
@@ -1860,7 +1793,7 @@
       "conditions": "On US Orders $40+",
       "offer_url": "https://versedskin.com/collections/last-chance",
       "source_url": "https://versedskin.com/collections/last-chance",
-      "fetched_at": "2026-12-16T21:09:20+00:00",
+      "fetched_at": "2026-12-17T05:57:42+00:00",
       "active": true
     },
     {
@@ -1870,7 +1803,7 @@
       "conditions": "(applies to US only",
       "offer_url": "https://atlascoffeeclub.com/collections/indonesia-offer-subscription",
       "source_url": "https://atlascoffeeclub.com/collections/indonesia-offer-subscription",
-      "fetched_at": "2026-12-16T21:09:21+00:00",
+      "fetched_at": "2026-12-17T05:57:44+00:00",
       "active": true
     },
     {
@@ -1880,7 +1813,7 @@
       "conditions": "Limited Time Sale",
       "offer_url": "https://atlascoffeeclub.com/collections/indonesia-offer-subscription",
       "source_url": "https://atlascoffeeclub.com/collections/indonesia-offer-subscription",
-      "fetched_at": "2026-12-16T21:09:21+00:00",
+      "fetched_at": "2026-12-17T05:57:44+00:00",
       "active": true
     },
     {
@@ -1890,7 +1823,7 @@
       "conditions": "Your First Order",
       "offer_url": "https://atlascoffeeclub.com/collections/indonesia-offer-subscription",
       "source_url": "https://atlascoffeeclub.com/collections/indonesia-offer-subscription",
-      "fetched_at": "2026-12-16T21:09:21+00:00",
+      "fetched_at": "2026-12-17T05:57:44+00:00",
       "active": true,
       "discount_percent": 50
     },
@@ -1901,7 +1834,7 @@
       "conditions": "When you pay it forward",
       "offer_url": "https://perelelhealth.com/collections/giveback-sale",
       "source_url": "https://perelelhealth.com/collections/giveback-sale",
-      "fetched_at": "2026-12-16T21:09:23+00:00",
+      "fetched_at": "2026-12-17T05:57:45+00:00",
       "active": true,
       "discount_percent": 20
     },
@@ -1912,7 +1845,7 @@
       "conditions": "Your first order",
       "offer_url": "https://perelelhealth.com/collections/giveback-sale",
       "source_url": "https://perelelhealth.com/collections/giveback-sale",
-      "fetched_at": "2026-12-16T21:09:23+00:00",
+      "fetched_at": "2026-12-17T05:57:45+00:00",
       "active": true,
       "discount_percent": 15
     },
@@ -1923,7 +1856,7 @@
       "conditions": "Auto-Renew Orders",
       "offer_url": "https://www.coterie.com/military",
       "source_url": "https://www.coterie.com/military",
-      "fetched_at": "2026-12-16T21:09:24+00:00",
+      "fetched_at": "2026-12-17T05:57:47+00:00",
       "active": true,
       "discount_percent": 15
     },
@@ -1934,7 +1867,7 @@
       "conditions": "Every Auto Renew order",
       "offer_url": "https://www.coterie.com/military",
       "source_url": "https://www.coterie.com/military",
-      "fetched_at": "2026-12-16T21:09:24+00:00",
+      "fetched_at": "2026-12-17T05:57:47+00:00",
       "active": true,
       "discount_percent": 10
     },
@@ -1945,7 +1878,7 @@
       "conditions": "On both of your active Auto-Renews",
       "offer_url": "https://www.coterie.com/military",
       "source_url": "https://www.coterie.com/military",
-      "fetched_at": "2026-12-16T21:09:24+00:00",
+      "fetched_at": "2026-12-17T05:57:47+00:00",
       "active": true
     },
     {
@@ -1955,7 +1888,7 @@
       "conditions": "OVER $50 USD",
       "offer_url": "https://ergobaby.com/en-us/collections/sale",
       "source_url": "https://ergobaby.com/en-us/collections/sale",
-      "fetched_at": "2026-12-16T21:09:26+00:00",
+      "fetched_at": "2026-12-17T05:57:48+00:00",
       "active": true
     },
     {
@@ -1965,7 +1898,7 @@
       "conditions": "Your first purchase",
       "offer_url": "https://ergobaby.com/en-us/collections/sale",
       "source_url": "https://ergobaby.com/en-us/collections/sale",
-      "fetched_at": "2026-12-16T21:09:26+00:00",
+      "fetched_at": "2026-12-17T05:57:48+00:00",
       "active": true,
       "discount_percent": 15
     },
@@ -1976,7 +1909,7 @@
       "conditions": "Get a free gift",
       "offer_url": "https://lovevery.com/pages/coupons",
       "source_url": "https://lovevery.com/pages/coupons",
-      "fetched_at": "2026-12-16T21:09:27+00:00",
+      "fetched_at": "2026-12-17T05:57:50+00:00",
       "active": true
     },
     {
@@ -1986,7 +1919,7 @@
       "conditions": "Subscribe to The Play Kits for a free gift. Gift options rotate periodically. Terms apply.",
       "offer_url": "https://lovevery.com/pages/coupons",
       "source_url": "https://lovevery.com/pages/coupons",
-      "fetched_at": "2026-12-16T21:09:27+00:00",
+      "fetched_at": "2026-12-17T05:57:50+00:00",
       "active": true
     }
   ]
